@@ -1,0 +1,90 @@
+💍 Prompt for Replit – Diamond & Gold Filter UI Update
+
+Project Context:
+This is an existing jewelry e-commerce project where product customization filters (for gold and diamond) are already functional and dynamic.
+You only need to adjust design and layout, not functionality or backend logic.
+
+Required UI Changes
+1️⃣ Gold Color Options Update
+
+Remove the following gold color options:
+
+❌ Green Gold
+
+❌ Purple Gold
+
+❌ Black Gold
+
+Keep and display only:
+
+✅ Yellow Gold
+
+✅ White Gold
+
+✅ Rose Gold
+
+Ensure these three options retain the circular color button design (radio-style selection with filled color and smooth hover animation).
+
+2️⃣ Diamond Filters as Dropdowns
+
+Convert all diamond filters (as shown in the uploaded image) from button/grid layout to dropdown menus.
+Specifically, these sections should become dropdowns:
+
+Diamond Cut
+
+Diamond Clarity
+
+Diamond Carat Weight
+
+Diamond Color Grade
+
+Each dropdown should:
+
+Use a modern, minimal dropdown style matching the site’s theme.
+
+Be easy to use on mobile and desktop.
+
+Show the currently selected option clearly.
+
+Maintain all existing logic for updating diamond prices dynamically.
+
+3️⃣ Compact & Responsive Card Layout
+
+Reduce overall card height and spacing:
+
+Make the card smaller and more compact, especially for mobile view.
+
+Adjust padding, margin, and font sizes for better responsiveness.
+
+Ensure the layout remains clean, aligned, and not crowded even with dropdowns.
+
+Do not remove or alter any working features — only adjust visual design and spacing.
+
+4️⃣ Text Change
+
+Find the sentence:
+“Price updates automatically based on your selections.”
+Replace it with:
+“Cost changes as you customize.”
+
+Design & UX Guidelines
+
+Maintain current color scheme, fonts, and brand style.
+
+Ensure dropdowns and color selectors feel luxury-grade and smooth.
+
+All transitions and hover effects should remain subtle and elegant.
+
+Functionality for price updates and filters must remain fully operational.
+
+✅ Deliverables
+
+Updated gold color filter (3 colors only).
+
+Diamond filters converted to dropdown style.
+
+Compact, mobile-friendly filter card.
+
+Text label updated to “Cost changes as you customize.”
+
+No change in functionality or backend behavior.

@@ -1,0 +1,78 @@
+🎨 Prompt for Replit – Gold Product Customization Card Redesign
+
+Project Context:
+This is an existing jewelry e-commerce project. The product customization (gold filter) section and its functionality are already working perfectly. You only need to redesign the look and layout to make it more elegant, space-efficient, and visually modern.
+⚠️ Do not change or remove any functionality, logic, or dynamic behavior.
+
+Required Design Enhancements
+1️⃣ Gold Color Selection Design
+
+Currently, gold color options (Yellow, White, Rose, Green, Purple, Black Gold) appear as rectangular buttons.
+
+Change this to circular color buttons:
+
+Each circle should display the actual fill color (e.g., yellow, white, pink/rose, green, purple, black).
+
+Use radio-style interaction — when a color is selected, it shows a clear active border or tick icon.
+
+Keep hover and selection transitions smooth and subtle (e.g., shadow or scale animation).
+
+Ensure the design looks premium and minimal, consistent with luxury jewelry aesthetics.
+
+2️⃣ Card Layout & Overall Style
+
+Redesign the entire customization card to look unique, compact, and modern, while keeping all existing elements and data intact.
+
+Maintain the same structure and spacing logic but:
+
+Use refined typography and spacing.
+
+Add light shadow, rounded corners, and balanced padding.
+
+Consider a subtle gradient background or soft tone that fits with the theme.
+
+Don’t change: labels, buttons, text, or event functionality. Only improve the UI visuals.
+
+3️⃣ Product Image Hover Effect
+
+Add a zoom effect on hover over the product image:
+
+When the user hovers on the image, it should smoothly enlarge (like in the 2nd uploaded image example).
+
+Maintain image quality and center alignment.
+
+Use CSS transitions (scale with transform and overflow hidden).
+
+Should feel elegant — not too large or abrupt.
+
+4️⃣ Compact Layout Adjustment
+
+There’s limited space below each product image.
+
+Adjust the filter section layout so it fits neatly in that small space:
+
+Use smart grid or flex layout to make it responsive.
+
+Reduce unnecessary padding or margins.
+
+Ensure all filters remain visible, usable, and readable even in compact mode.
+
+5️⃣ Final Notes
+
+Do not modify or remove any existing JavaScript or data logic (dynamic pricing, filter behavior, product API, etc.).
+
+Ensure all animations and hover effects are smooth and performance-optimized.
+
+Maintain responsiveness across desktop, tablet, and mobile.
+
+Keep design consistency with the rest of the website (colors, fonts, button styles).
+
+✅ Deliverables
+
+Updated and modernized product customization card (HTML/CSS only).
+
+Circular gold color options with smooth selection animation.
+
+Elegant hover zoom effect on product image.
+
+Compact, premium-looking UI — no functionality changes.

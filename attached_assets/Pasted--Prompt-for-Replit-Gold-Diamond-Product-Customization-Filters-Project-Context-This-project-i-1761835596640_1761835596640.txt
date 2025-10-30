@@ -1,0 +1,69 @@
+💎 Prompt for Replit (Gold & Diamond Product Customization Filters)
+
+Project Context:
+This project is an existing jewelry e-commerce site showing gold rings, necklaces, bangles, bracelets, etc. Please modify only the product display section (as shown in the uploaded image) to include dynamic filters for customization — without changing the existing layout, design, or functionality elsewhere.
+
+Required Changes:
+1️⃣ Add Filter Section (Below Product Image)
+
+Add a filter panel below each gold product image.
+
+The filter should allow customers to customize jewelry according to:
+
+Carat: 18K, 22K, 24K
+
+Color: White Gold, Green Gold, Purple Gold, Black Gold, etc.
+
+The filter UI must be modern, clean, and attractive, fitting seamlessly under each product image.
+
+Filters must be fully dynamic — fetched or updated based on product type and not hardcoded.
+
+2️⃣ Dynamic Pricing Based on Filter
+
+When a customer changes the carat or color filter, the product price should update automatically.
+
+For example:
+
+Default (initial load): 22K price shown.
+
+If user selects 18K: reduce price proportionally.
+
+If user selects 24K: increase price proportionally.
+
+Smooth transition (no reload) — use JavaScript or React state updates.
+
+3️⃣ Diamond Product Filter
+
+For diamond products, add similar filters:
+
+Cut, Clarity, Carat, and Color.
+
+The filters should dynamically affect the displayed diamond price according to selections.
+
+4️⃣ Design & UX Requirements
+
+Do not modify any existing content, layout, or design outside the product filter section.
+
+The new filter section should:
+
+Match the current theme and color palette.
+
+Be intuitive, attractive, and smooth to use.
+
+Work across all devices (responsive).
+
+5️⃣ Technical Requirements
+
+Keep all existing functions intact (product display, image carousel, buttons, etc.).
+
+Code should be clean, reusable, and well-commented.
+
+Support integration with future backend logic (pricing API or database).
+
+✅ Deliverables
+
+Updated front-end code with working gold and diamond filters.
+
+Dynamic price adjustment on filter change.
+
+No breaking changes in design or layout.

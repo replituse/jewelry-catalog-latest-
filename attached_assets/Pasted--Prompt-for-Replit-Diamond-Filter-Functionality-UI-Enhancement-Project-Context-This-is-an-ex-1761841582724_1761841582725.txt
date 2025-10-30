@@ -1,0 +1,60 @@
+💎 Prompt for Replit – Diamond Filter Functionality & UI Enhancement
+
+Project Context:
+This is an existing jewelry e-commerce project. Both gold and diamond product filters are already dynamic and functional.
+You only need to update specific behaviors and layout — no backend or structural code changes required.
+
+Required Changes
+1️⃣ Diamond Filter Dynamic Pricing
+
+Currently, the diamond filters (Diamond Cut, Clarity, Carat Weight, and Color Grade) are displayed using dropdowns.
+
+Update the functionality so that when any of these filters change, the product price updates dynamically, just like how it works for gold filters:
+
+Example: Selecting a higher-quality diamond cut or color increases the price.
+
+Selecting a lower-quality cut or clarity decreases the price.
+
+The price update must be instant, smooth, and follow the same dynamic logic used for gold filters (Select Carat & Select Gold Color).
+
+2️⃣ Two-Column Layout for Dropdowns
+
+Redesign the diamond dropdown filter section to display in two columns on both desktop and mobile views.
+
+Each column should adjust responsively:
+
+On desktop, show two side-by-side columns for a balanced look.
+
+On mobile, keep two compact columns without breaking layout or text.
+
+Ensure all dropdowns remain fully visible and functional, with consistent spacing and alignment.
+
+3️⃣ Update Title Text
+
+Find the section heading that currently says:
+“Customize Your Gold Jewelry”
+
+Replace it with:
+“Customize Your Jewelry”
+
+Ensure typography, color, and icon styling remain the same — only remove the word “Gold”.
+
+Design & UX Guidelines
+
+Keep all dropdowns visually consistent with the existing design (colors, borders, radius, and fonts).
+
+Maintain all transitions and hover/focus effects.
+
+Ensure all updates are responsive, smooth, and lightweight.
+
+Do not modify or remove any existing logic, components, or product display structure outside this section.
+
+✅ Deliverables
+
+Fully functional diamond filter section with dynamic price updates (matching gold filter behavior).
+
+Two-column responsive layout for diamond dropdowns.
+
+Updated section heading (“Customize Your Jewelry”).
+
+All features working seamlessly across mobile and desktop.
